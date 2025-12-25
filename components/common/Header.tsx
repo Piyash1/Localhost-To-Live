@@ -5,6 +5,7 @@ import {
   SparkleIcon,
 } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "../ui/button";
 import {
   SignedIn,
@@ -18,7 +19,7 @@ import CustomUserButton from "./custom-user-button";
 const Logo = () => {
   return (
     <Link href="/" className="flex items-center group shrink-0">
-      <img
+      <Image
         src="/logo.png"
         alt="LocalhostToLive Logo"
         width={48}

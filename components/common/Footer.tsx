@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Github, Twitter, Linkedin } from "lucide-react";
 
 const footerLinks = [
@@ -37,7 +38,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4 lg:grid-cols-5">
           <div className="md:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <img src="/logo.png" alt="Logo" className="w-8 h-8" />
+              <Image src="/logo.png" alt="Logo" width={32} height={32} className="w-8 h-8" />
               <span className="font-bold text-xl">
                 Localhost<span className="text-primary">ToLive</span>
               </span>

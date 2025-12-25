@@ -23,7 +23,7 @@ export default function ProductSubmitForm() {
     initialState
   );
 
-  const { error, message, success } = state;
+  const { error } = state;
 
   return (
     <form action={formAction} className="space-y-6">
